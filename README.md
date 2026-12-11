@@ -1,55 +1,41 @@
+<div align="center">
+  <img src="assets/hero.svg" width="100%" alt="Artush Bagratunyan — Beyond the code" />
+</div>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,100:ff0000&height=220&section=header&text=ARTUSH&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SYSTEM%20ONLINE&descAlignY=58"/>
+**Building thoughtful digital experiences, one line at a time.**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&pause=1000&color=FF3333&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Python+%7C+Django+%7C+React;Code.+Build.+Evolve.;Welcome+to+my+profile"/>
+Python & Django · JavaScript & React · Based in Armenia
+
+[Explore my repositories](https://github.com/artushbagratunyan?tab=repositories) · [GitHub profile](https://github.com/artushbagratunyan)
 
 </div>
 
-## 01 // ABOUT ME
+<br />
 
-```python
-class Developer:
-    name = "Artush Bagratunyan"
-    role = "Full Stack Developer"
-    location = "Armenia"
-    languages = ["Python", "JavaScript"]
-    mindset = "Never stop learning"
-```
-
-## 02 // TECH STACK
+## 01 — My ecosystem
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,django,js,react,html,css,sass,vite,git,github,postgres,sqlite,vscode&theme=dark&perline=7"/>
-
+  <img src="assets/ecosystem.svg" width="100%" alt="Technology stack: Python, Django, React, JavaScript, HTML, CSS, Sass, Vite, PostgreSQL, SQLite, Git and VS Code" />
 </div>
 
-## 03 // GITHUB STATISTICS
+## 02 — Development journey
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=artushbagratunyan&show_icons=true&bg_color=0d0d0d&title_color=ff3333&text_color=ffffff&icon_color=ff3333&border_color=441111"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=artushbagratunyan&layout=compact&bg_color=0d0d0d&title_color=ff3333&text_color=ffffff&border_color=441111"/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=artushbagratunyan&theme=dark&background=0D0D0D&border=441111&ring=FF3333&fire=FF0000&currStreakLabel=FF3333"/>
-
+  <img src="assets/journey.svg" width="100%" alt="GitHub contribution statistics and isometric contribution calendar" />
 </div>
 
-## 04 // ACTIVITY
+<div align="center">
+  <sub>Contribution data refreshed daily by GitHub Actions. Private activity may not be included.</sub>
+</div>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=artushbagratunyan&bg_color=0d0d0d&color=ff3333&line=ff0000&point=ffffff&hide_border=true&area=true"/>
+## 03 — What I am exploring
+
+- **Backend:** building clean APIs and reliable application logic.
+- **Frontend:** creating responsive and intuitive interfaces.
+- **Growth:** improving my engineering skills through hands-on projects.
 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=artushbagratunyan&color=red&style=for-the-badge&label=PROFILE+VIEWS"/>
-
-<br/>
-
-**CODE IS MY LANGUAGE.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,100:ff0000&height=120&section=footer"/>
-
+  <img src="assets/footer.svg" width="100%" alt="Create quietly. Let the work speak." />
 </div>
