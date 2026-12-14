@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc">
-<title id="title">Artush — current focus</title><desc id="desc">Animated dark editorial status panel showing frontend, backend and ongoing learning.</desc>
-<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FAF3EA" stroke-opacity=".055"/></pattern></defs>
-<rect width="520" height="300" rx="8" fill="#20242B"/>
-<rect width="520" height="300" rx="8" fill="url(#g)"/>
-<rect x="20" y="21" width="7" height="7" fill="#EE5543"/><text x="40" y="29" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#F5F0E8">CURRENT SIGNAL</text>
-<circle cx="480" cy="25" r="5" fill="#EA5642"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
-<path d="M20 45H500" stroke="#F5F0E8" stroke-opacity=".2"/>
-<g font-family="Arial, Helvetica, sans-serif">
-<text x="25" y="85" font-size="13" font-weight="700" letter-spacing="2" fill="#F26851">01 / INTERFACES</text>
-<text x="25" y="110" font-size="21" font-weight="700" fill="#F5F0E8">React · JavaScript · Vite</text>
-<path d="M25 127H490" stroke="#FFFFFF" stroke-opacity=".13"/>
-<text x="25" y="157" font-size="13" font-weight="700" letter-spacing="2" fill="#F26851">02 / SYSTEMS</text>
-<text x="25" y="182" font-size="21" font-weight="700" fill="#F5F0E8">Python · Django · REST</text>
-<path d="M25 199H490" stroke="#FFFFFF" stroke-opacity=".13"/>
-<text x="25" y="228" font-size="13" font-weight="700" letter-spacing="2" fill="#F26851">03 / ALWAYS IN PROGRESS</text>
-<text x="25" y="253" font-size="19" font-weight="700" fill="#F5F0E8">Learning through real projects</text>
-<text x="25" y="283" font-size="11" letter-spacing="1" fill="#B9B2AB">STATUS: BUILDING THINGS THAT WORK</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="300" viewBox="0 0 540 300" role="img" aria-labelledby="title desc">
+<title id="title">Developer loadout</title><desc id="desc">Game HUD with animated decorative skill indicators for frontend backend and tools.</desc>
+<rect x="1" y="1" width="538" height="298" rx="9" fill="#131332" stroke="#8071D5" stroke-width="2"/>
+<rect x="14" y="14" width="512" height="272" rx="3" fill="#201D44" stroke="#4B417D"/>
+<g font-family="Courier New,monospace">
+<text x="29" y="43" font-size="19" font-weight="bold" fill="#A7FFD7">[ DEVELOPER LOADOUT ]</text>
+<text x="29" y="80" font-size="17" fill="#FFF9FF">01  FRONTEND</text><text x="29" y="101" font-size="13" fill="#B9AEE8">HTML / CSS / REACT / JS</text>
+<text x="29" y="140" font-size="17" fill="#FFF9FF">02  BACKEND</text><text x="29" y="161" font-size="13" fill="#B9AEE8">PYTHON / DJANGO / REST</text>
+<text x="29" y="201" font-size="17" fill="#FFF9FF">03  WORKFLOW</text><text x="29" y="222" font-size="13" fill="#B9AEE8">GIT / GITHUB / FIGMA</text>
+<text x="29" y="265" font-size="14" fill="#A7FFD7">STATUS  ▸  ALWAYS BUILDING</text>
 </g>
-<rect x="454" y="275" width="28" height="2" fill="#EA5642"><animate attributeName="width" values="10;35;10" dur="3.8s" repeatCount="indefinite"/></rect>
+<g fill="#3E345E"><rect x="325" y="72" width="180" height="16"/><rect x="325" y="132" width="180" height="16"/><rect x="325" y="192" width="180" height="16"/></g>
+<g fill="#A7FFD7"><rect x="328" y="75" width="116" height="10"><animate attributeName="width" values="97;116;97" dur="3.8s" repeatCount="indefinite"/></rect>
+<rect x="328" y="135" width="110" height="10"><animate attributeName="width" values="92;110;92" dur="4.3s" repeatCount="indefinite"/></rect>
+<rect x="328" y="195" width="127" height="10"><animate attributeName="width" values="110;127;110" dur="5s" repeatCount="indefinite"/></rect></g>
 </svg>
