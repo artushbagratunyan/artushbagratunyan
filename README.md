@@ -1,88 +1,118 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Artush Bagratunyan — Crimson Cyber developer profile" />
+<img src="assets/hero.svg" width="100%" alt="Artush Bagratunyan — red and ivory editorial developer poster" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3200&amp;pause=1300&amp;color=FF526B&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=From+ideas+to+interfaces.;From+logic+to+reliable+APIs.;Always+learning.+Always+building." alt="From ideas to interfaces. From logic to reliable APIs. Always learning, always building." />
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-ARTUSHBAGRATUNYAN-101218?style=for-the-badge&logo=github&logoColor=white&labelColor=9e253b)](https://github.com/artushbagratunyan)
-[![Repositories](https://img.shields.io/badge/EXPLORE-REPOSITORIES-101218?style=for-the-badge&logo=git&logoColor=white&labelColor=9e253b)](https://github.com/artushbagratunyan?tab=repositories)
+<strong>FULL-STACK DEVELOPMENT &nbsp; / &nbsp; MADE IN ARMENIA</strong>
+
+<br/><br/>
+
+<a href="https://github.com/artushbagratunyan?tab=repositories"><img alt="Explore my projects" src="https://img.shields.io/badge/EXPLORE_THE_WORK-20242B?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+<a href="https://github.com/artushbagratunyan/easy-learn"><img alt="Featured project Easy Learn" src="https://img.shields.io/badge/FEATURED_PROJECT-EASY_LEARN-D73C32?style=for-the-badge&amp;logo=react&amp;logoColor=white" /></a>
 
 </div>
 
-## 01 / Behind the code
+<br/>
 
-I'm Artush, a developer from Armenia working across frontend and backend development. I enjoy turning ideas into usable interfaces, building reliable APIs, and improving through hands-on team projects.
+<table>
+<tr>
+<td width="55%" valign="top">
 
-```text
-> focus      Full-stack web development
-> frontend   React / JavaScript / responsive interfaces
-> backend    Python / Django / REST APIs
-> mindset    Learn. Build. Test. Improve.
-```
+## I make ideas usable.
 
-## 02 / Technology stack
+I'm **Artush**, a developer based in **Armenia**. I work on the parts people see and the systems behind them — from responsive React interfaces to Django APIs.
+
+I like building with a team, testing the little details, and making each iteration better than the last.
+
+**My approach:** design it → build it → break it → improve it.
+
+</td>
+<td width="45%" valign="middle"><img src="assets/focus.svg" width="100%" alt="Animated current focus panel: React, Django, and continuous learning" /></td>
+</tr>
+</table>
+
+## SELECTED WORK
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>✦ Easy Learn</h3>
+<p><strong>Making programming feel like an adventure.</strong></p>
+<p>An interactive learning experience for HTML, CSS, JavaScript and Python, built with a team using React, Vite, Django REST Framework and SQLite.</p>
+<a href="https://github.com/artushbagratunyan/easy-learn"><strong>View repository ↗</strong></a>
+</td>
+<td width="50%" valign="top">
+<h3>✦ geko</h3>
+<p><strong>My development workspace.</strong></p>
+<p>A repository on my GitHub for exploring code and tracking development work.</p>
+<a href="https://github.com/artushbagratunyan/geko"><strong>Explore source ↗</strong></a>
+</td>
+</tr>
+</table>
+
+## THE TOOLKIT
 
 <div align="center">
 
-**FRONTEND**
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,react,vite&amp;theme=light" alt="HTML CSS Sass JavaScript React Vite" />
 
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,react,vite&amp;theme=dark" alt="HTML, CSS, Sass, JavaScript, React, Vite" />
+**The visible side** — HTML · CSS · Sass · JavaScript · React · Vite
 
-**BACKEND &amp; DATABASES**
+<br/>
 
-<img src="https://skillicons.dev/icons?i=python,django,postgres,sqlite&amp;theme=dark" alt="Python, Django, PostgreSQL, SQLite" />
+<img src="https://skillicons.dev/icons?i=python,django,postgres,sqlite&amp;theme=light" alt="Python Django PostgreSQL SQLite" />
 
-**WORKFLOW &amp; DESIGN**
+**Behind the scenes** — Python · Django · REST APIs · PostgreSQL · SQLite
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&amp;theme=dark" alt="Git, GitHub, VS Code, Figma" />
+<br/>
 
-[![ChatGPT](https://img.shields.io/badge/ChatGPT-OpenAI-101218?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/)
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&amp;theme=light" alt="Git GitHub VS Code Figma" />
+
+**The process** — Git · GitHub · VS Code · Figma
+
+<br/><br/>
+
+<a href="https://openai.com/"><img src="https://img.shields.io/badge/OPENAI-TOOLS_I_EXPLORE-20242B?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI" /></a>
+<a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/CHATGPT-LEARNING_%26_WORKFLOW-D73C32?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="ChatGPT" /></a>
 
 </div>
 
-## 03 / Selected work
-
-| Project | Overview |
-| :--- | :--- |
-| **[Easy Learn](https://github.com/artushbagratunyan/easy-learn)** | A team-built interactive coding education project. React, Vite, Django REST Framework and SQLite. |
-| **[geko](https://github.com/artushbagratunyan/geko)** | A public development repository — explore the source code. |
-| **[Profile experience](https://github.com/artushbagratunyan/artushbagratunyan)** | Custom SVG visuals, GitHub profile design and contribution animations. |
-
-[Explore all public repositories →](https://github.com/artushbagratunyan?tab=repositories)
-
-## 04 / GitHub telemetry
+## GITHUB, IN MOTION
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=artushbagratunyan&amp;theme=radical" width="100%" alt="GitHub contribution overview" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=artushbagratunyan&amp;theme=default" width="100%" alt="Public GitHub contribution timeline" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=artushbagratunyan&amp;theme=radical" width="48%" alt="GitHub statistics" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=artushbagratunyan&amp;theme=radical" width="48%" alt="Most used languages by commits" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=artushbagratunyan&amp;theme=default" width="48%" alt="GitHub activity statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=artushbagratunyan&amp;theme=default" width="48%" alt="Languages by public commits" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=artushbagratunyan&amp;bg_color=0D1117&amp;color=FF778B&amp;line=FF405A&amp;point=F5DCE2&amp;area=true&amp;area_color=9E253B&amp;hide_border=true&amp;custom_title=CONTRIBUTION%20TIMELINE" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=artushbagratunyan&amp;bg_color=FAF7F1&amp;color=24252B&amp;line=D73C32&amp;point=D73C32&amp;area=true&amp;area_color=E9B4AA&amp;hide_border=true&amp;custom_title=THE%20BUILD%20LOG" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
-[View native GitHub contributions →](https://github.com/artushbagratunyan#year-list)
-
-<sub>Live cards reflect public activity and may occasionally be unavailable.</sub>
-
-## 05 / Contribution sequence
-
+<details>
+<summary><strong>One more thing: the contribution snake</strong></summary>
+<br/>
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/artushbagratunyan/artushbagratunyan/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
-
+<img src="https://raw.githubusercontent.com/artushbagratunyan/artushbagratunyan/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake generated by GitHub Actions" />
 </div>
+</details>
 
 ---
 
 <div align="center">
 
-<sub>ARTUSH BAGRATUNYAN &nbsp; / &nbsp; DESIGN · DEVELOPMENT · PROGRESS</sub>
+### LESS TALK. MORE BUILDING.
 
-**Good code is built one improvement at a time.**
+<sub>ARTUSH BAGRATUNYAN &nbsp; • &nbsp; CODE / DESIGN / CURIOSITY</sub>
 
-[![Profile views](https://komarev.com/ghpvc/?username=artushbagratunyan&amp;label=PROFILE+VIEWS&amp;color=b52c46&amp;style=flat-square)](https://github.com/artushbagratunyan)
+<br/>
+
+<a href="https://github.com/artushbagratunyan?tab=repositories"><strong>Browse all repositories</strong></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=artushbagratunyan&amp;label=VISITORS&amp;color=d73c32&amp;style=flat-square" alt="Profile visitors counter" />
 
 </div>
