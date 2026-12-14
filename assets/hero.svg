@@ -1,48 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="420" viewBox="0 0 1080 420" role="img" aria-labelledby="title desc">
-<title id="title">Artush Bagratunyan — Editorial Tech</title>
-<desc id="desc">Ivory editorial poster with oversized black and red typography, an abstract orbit and subtle motion.</desc>
-<defs>
-  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#17202a" opacity=".12"/></pattern>
-  <clipPath id="disc"><circle cx="857" cy="212" r="137"/></clipPath>
-  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF7F1"/><stop offset="1" stop-color="#EEE7DE"/></linearGradient>
-  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F55E47"/><stop offset="1" stop-color="#C92E2D"/></linearGradient>
-</defs>
-<rect width="1080" height="420" fill="url(#paper)"/>
-<rect width="1080" height="420" fill="url(#dots)" opacity=".45"/>
-<rect width="13" height="420" fill="#D73C32"/>
-<path d="M44 54H1035" stroke="#24252B" stroke-width="1" opacity=".28"/>
-<path d="M44 359H1035" stroke="#24252B" stroke-width="1" opacity=".28"/>
-<g font-family="Arial, Helvetica, sans-serif">
- <text x="48" y="39" font-size="13" font-weight="700" letter-spacing="3" fill="#24252B">AB / INDEPENDENT DEVELOPER</text>
- <text x="1033" y="39" font-size="12" font-weight="700" letter-spacing="2" fill="#D73C32" text-anchor="end">EST. IN CURIOSITY</text>
- <rect x="48" y="78" width="66" height="7" fill="#D73C32"/>
- <text x="44" y="187" font-size="109" font-weight="900" letter-spacing="-6" fill="#1B1D24">ARTUSH<tspan fill="#D73C32">.</tspan></text>
- <text x="49" y="252" font-size="50" font-weight="800" letter-spacing="-1.4" fill="#C93731">BAGRATUNYAN</text>
- <text x="49" y="299" font-size="18" font-weight="600" letter-spacing=".2" fill="#303139">Design-minded. Backend-capable.</text>
- <text x="49" y="327" font-size="15" fill="#6E6A69">React + Django / ideas into working products</text>
- <text x="49" y="390" font-size="12" font-weight="700" letter-spacing="1.8" fill="#24252B">ARMENIA    /    BUILD — TEST — REFINE</text>
- <text x="1033" y="390" text-anchor="end" font-size="12" font-weight="700" letter-spacing="2" fill="#D73C32">VOL. 01 / 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Artush Bagratunyan - Developer Quest</title>
+<desc id="desc">Animated pixel-game inspired portfolio with floating coding island, midnight sky and mint highlights.</desc>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B20"/><stop offset=".57" stop-color="#17143F"/><stop offset="1" stop-color="#2A1C5B"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#B2A5F7" stroke-opacity=".06" fill="none"/></pattern><clipPath id="cut"><rect width="1200" height="440" rx="14"/></clipPath></defs>
+<g clip-path="url(#cut)"><rect width="1200" height="440" fill="url(#sky)"/><rect width="1200" height="440" fill="url(#grid)"/><rect x="77" y="71" width="6" height="6" fill="#b6a4ff"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></rect><rect x="205" y="45" width="3" height="3" fill="#a8ffd6"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></rect><rect x="411" y="80" width="3" height="3" fill="#b6a4ff"><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></rect><rect x="566" y="52" width="6" height="6" fill="#a8ffd6"><animate attributeName="opacity" values=".25;1;.25" dur="5s" repeatCount="indefinite"/></rect><rect x="700" y="102" width="3" height="3" fill="#b6a4ff"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></rect><rect x="1009" y="70" width="3" height="3" fill="#a8ffd6"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></rect><rect x="1140" y="124" width="6" height="6" fill="#b6a4ff"><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></rect><rect x="618" y="296" width="3" height="3" fill="#a8ffd6"><animate attributeName="opacity" values=".25;1;.25" dur="5s" repeatCount="indefinite"/></rect><rect x="98" y="338" width="3" height="3" fill="#b6a4ff"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></rect><rect x="1072" y="43" width="6" height="6" fill="#a8ffd6"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></rect><rect x="550" y="367" width="3" height="3" fill="#b6a4ff"><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></rect><rect x="792" y="41" width="3" height="3" fill="#a8ffd6"><animate attributeName="opacity" values=".25;1;.25" dur="5s" repeatCount="indefinite"/></rect>
+<path d="M25 90V25h65M1110 25h65v65M25 350v65h65M1110 415h65v-65" fill="none" stroke="#A9FFD5" stroke-opacity=".5" stroke-width="3"/>
+<rect x="46" y="35" width="406" height="30" rx="3" fill="#29244E" stroke="#7E6DC7" stroke-opacity=".7"/><circle cx="62" cy="50" r="5" fill="#A7FFD7"/>
+<g font-family="Courier New,monospace"><text x="77" y="54" font-size="14" fill="#DDD4FF" font-weight="bold" letter-spacing="1">PLAYER PROFILE / ARTUSH.EXE</text>
+<text x="54" y="267" font-size="18" font-weight="bold" fill="#D6D1FF">FULL-STACK DEVELOPER</text>
+<text x="54" y="317" font-size="16" fill="#BEB5E7">BUILD · TEST · LEARN · REPEAT</text>
+<text x="69" y="370" font-size="15" font-weight="bold" fill="#121A32">EXPLORE PROJECTS &gt;</text>
+<text x="280" y="369" font-size="15" fill="#E3DDFE">ARMENIA / ONLINE</text>
+<text x="1153" y="408" font-size="12" fill="#B5A6E6" text-anchor="end">QUEST ID: AB-2026</text></g>
+<text x="47" y="153" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="81" letter-spacing="1" fill="#FAF8FF">ARTUSH</text>
+<text x="47" y="230" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="60" letter-spacing="-1" fill="#A7FFD7">BAGRATUNYAN</text>
+<path d="M54 286H477" stroke="#6D6694"/><rect x="52" y="340" width="204" height="46" rx="3" fill="#A7FFD7"/>
+<rect x="267" y="340" width="185" height="46" rx="3" stroke="#8273D4" fill="#29234D"/>
+<ellipse cx="897" cy="364" rx="250" ry="30" fill="#5EE9D1" opacity=".12"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="4.4s" repeatCount="indefinite"/>
+<path d="M677 312 879 230 1111 309 904 394Z" fill="#564184"/>
+<path d="M677 312 904 394 904 412 677 333Z" fill="#302553"/>
+<path d="M904 394 1111 309 1111 327 904 412Z" fill="#3A2A66"/>
+<path d="M705 313 879 245 1082 311 904 378Z" fill="#35275F" stroke="#A797FF" stroke-width="3"/>
+<path d="M802 143 916 105 1027 151 911 193Z" fill="#262354" stroke="#9D8AF8" stroke-width="2"/>
+<path d="M802 143 911 193 911 300 802 253Z" fill="#25234D" stroke="#8273C4" stroke-width="2"/>
+<path d="M911 193 1027 151 1027 261 911 300Z" fill="#172541" stroke="#8273C4" stroke-width="2"/>
+<path d="M923 199 1013 166 1013 248 923 279Z" fill="#0D1A35" stroke="#9CFFE7" stroke-width="3"/>
+<path d="M934 215 949 209 949 217 934 223ZM955 207 971 201 971 209 955 215ZM934 237 980 220 980 227 934 244ZM934 251 997 228 997 235 934 258Z" fill="#A7FFD7"/>
+<path d="M829 167 885 193 885 201 829 175ZM829 185 872 204 872 212 829 193ZM829 204 883 228 883 236 829 212Z" fill="#A39BFF"/>
+<path d="M816 309 880 283 964 315 897 341Z" fill="#B7A6FF"/><path d="M827 309 880 290 950 315 898 334Z" fill="#292454"/>
+<g stroke="#9286DB" stroke-width="3"><path d="M840 310 901 330M852 304 914 325M865 300 927 320M877 294 940 315"/></g>
+<path d="M746 281H773V312H746Z" fill="#8965C1"/><path d="M742 278H777V288H742Z" fill="#B0A3FB"/>
+<path d="M756 246H765V283H756ZM746 257H756V271H746ZM765 258H775V272H765Z" fill="#A7FFD7"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="2.8s" repeatCount="indefinite"/><path d="M1063 168H1074V157H1090V168H1101V184H1090V195H1074V184H1063Z" fill="#B6A4FF"/><rect x="1074" y="168" width="16" height="16" fill="#A7FFD7"/></g>
 </g>
-<g>
- <circle cx="857" cy="212" r="167" fill="none" stroke="#D73C32" stroke-width="1.5" opacity=".42" stroke-dasharray="4 12"/>
- <circle cx="857" cy="212" r="151" fill="none" stroke="#24252B" stroke-width="1.5" opacity=".25"/>
- <g><animateTransform attributeName="transform" type="rotate" from="0 857 212" to="360 857 212" dur="28s" repeatCount="indefinite"/>
-   <path d="M857 45A167 167 0 0 1 1016 163" fill="none" stroke="#D73C32" stroke-width="6" stroke-linecap="round"/>
-   <circle cx="857" cy="45" r="7" fill="#D73C32"/>
- </g>
- <circle cx="857" cy="212" r="137" fill="#1D222B"/>
- <g clip-path="url(#disc)">
-   <path d="M663 84 887 409M707 55 931 380M751 27 975 352M795 0 1019 324M839 -27 1063 296" stroke="#ECE9E2" stroke-width="10" opacity=".13"/>
-   <path d="M712 291 925 87M742 329 955 125M778 356 991 152" stroke="#F85C47" stroke-width="13" opacity=".98"/>
-   <path d="M764 117H962M764 310H962" stroke="#EAE6DF" stroke-opacity=".24" stroke-width="1"/>
- </g>
- <rect x="809" y="175" width="104" height="77" rx="1" fill="#F3EFE7" transform="rotate(-8 861 213)"/>
- <text x="860" y="235" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="900" letter-spacing="-5" fill="#D73C32" transform="rotate(-8 861 213)">AB</text>
- <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">
-   <rect x="724" y="338" width="269" height="29" rx="1" fill="#D73C32"/>
-   <text x="858" y="357" fill="#FFF8EF" text-anchor="middle">THINK / MAKE / SHIP / REPEAT</text>
- </g>
- <circle cx="1021" cy="213" r="5" fill="#D73C32"><animate attributeName="opacity" values="1;.24;1" dur="2.7s" repeatCount="indefinite"/></circle>
-</g>
-<path d="M1046 12V409M26 12V409" stroke="#161920" stroke-opacity=".15"/>
-</svg>
+</g></svg>
