@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Artush Bagratunyan — Crimson Cyber developer profile" />
+<img src="assets/crimson-yerevan.jpg" width="100%" alt="Artush Bagratunyan — Full-stack developer, red cyberpunk Yerevan and Mount Ararat" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3200&amp;pause=1300&amp;color=FF526B&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=From+ideas+to+interfaces.;From+logic+to+reliable+APIs.;Always+learning.+Always+building." alt="From ideas to interfaces. From logic to reliable APIs. Always learning, always building." />
 
-[![GitHub](https://img.shields.io/badge/GITHUB-ARTUSHBAGRATUNYAN-101218?style=for-the-badge&logo=github&logoColor=white&labelColor=9e253b)](https://github.com/artushbagratunyan)
-[![Repositories](https://img.shields.io/badge/EXPLORE-REPOSITORIES-101218?style=for-the-badge&logo=git&logoColor=white&labelColor=9e253b)](https://github.com/artushbagratunyan?tab=repositories)
+[![My Projects](https://img.shields.io/badge/MY%20PROJECTS-B51E35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/artushbagratunyan?tab=repositories)
+[![About Me](https://img.shields.io/badge/ABOUT%20ME-141219?style=for-the-badge&logo=readme&logoColor=white)](#01--behind-the-code)
 
 </div>
 
