@@ -1,21 +1,88 @@
-<div align="center"><img width="100%" alt="Artush Bagratunyan — Beyond the Code" src="https://capsule-render.vercel.app/api?type=venom&amp;color=0:080B10,50:202C40,100:080B10&amp;height=260&amp;section=header&amp;text=ARTUSH&amp;fontSize=78&amp;fontColor=E7EDF8&amp;fontAlignY=43&amp;animation=fadeIn&amp;desc=B%20A%20G%20R%20A%20T%20U%20N%20Y%20A%20N&amp;descSize=15&amp;descAlignY=62" /><img width="650" alt="Beyond the code — animated introduction" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=400&amp;size=18&amp;duration=3500&amp;pause=1200&amp;color=AAB8D1&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=B+E+Y+O+N+D+++T+H+E+++C+O+D+E;Ideas+into+reality.;Build.+Learn.+Evolve." /><sub>D E S I G N   /   D E V E L O P M E N T   /   I N N O V A T I O N</sub>
-Ideas into reality.
-Full-stack development · Armenia
+<div align="center">
 
-I enjoy building clean interfaces, reliable backends and meaningful digital experiences.
-</div>01 / The ecosystem
-<div align="center"><sub>F R O N T E N D</sub>
-<img alt="Frontend technologies" src="https://skillicons.dev/icons?i=html,css,sass,js,react,vite&amp;theme=dark" />
-<sub>B A C K E N D   /   D A T A</sub>
-<img alt="Backend technologies" src="https://skillicons.dev/icons?i=python,django,postgres,sqlite&amp;theme=dark" />
-<sub>D E V E L O P M E N T   T O O L S</sub>
-<img alt="Development tools" src="https://skillicons.dev/icons?i=git,github,vscode,figma&amp;theme=dark" /></div>02 / Development journey
-<div align="center"><img width="100%" alt="GitHub profile overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=artushbagratunyan&amp;theme=github_dark" /><img width="49%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=artushbagratunyan&amp;theme=github_dark" />
-<img width="49%" alt="Most used languages by commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=artushbagratunyan&amp;theme=github_dark" /><a href="https://github.com/artushbagratunyan#year-list">View GitHub activity</a>
-</div>03 / The rhythm of code
-<img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=artushbagratunyan&amp;bg_color=0D1117&amp;color=AAB8D1&amp;line=8196BC&amp;point=E7EDF8&amp;area=true&amp;area_color=526887&amp;hide_border=true&amp;custom_title=Contribution%20Timeline" /><div align="center"><sub>Every contribution is a step forward.</sub>
+<img src="assets/hero.svg" width="100%" alt="Artush Bagratunyan — Crimson Cyber developer profile" />
 
-Create quietly. Let the work speak.
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=artushbagratunyan&amp;label=PROFILE+VIEWS&amp;color=303C50&amp;style=flat-square" />
-<sub>ARTUSH BAGRATUNYAN   /   DIGITAL PORTFOLIO</sub>
-<img width="100%" alt="Cinematic footer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080B10,50:202C40,100:080B10&amp;height=100&amp;section=footer" /></div>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3200&amp;pause=1300&amp;color=FF526B&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=From+ideas+to+interfaces.;From+logic+to+reliable+APIs.;Always+learning.+Always+building." alt="From ideas to interfaces. From logic to reliable APIs. Always learning, always building." />
+
+[![GitHub](https://img.shields.io/badge/GITHUB-ARTUSHBAGRATUNYAN-101218?style=for-the-badge&logo=github&logoColor=white&labelColor=9e253b)](https://github.com/artushbagratunyan)
+[![Repositories](https://img.shields.io/badge/EXPLORE-REPOSITORIES-101218?style=for-the-badge&logo=git&logoColor=white&labelColor=9e253b)](https://github.com/artushbagratunyan?tab=repositories)
+
+</div>
+
+## 01 / Behind the code
+
+I'm Artush, a developer from Armenia working across frontend and backend development. I enjoy turning ideas into usable interfaces, building reliable APIs, and improving through hands-on team projects.
+
+```text
+> focus      Full-stack web development
+> frontend   React / JavaScript / responsive interfaces
+> backend    Python / Django / REST APIs
+> mindset    Learn. Build. Test. Improve.
+```
+
+## 02 / Technology stack
+
+<div align="center">
+
+**FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,react,vite&amp;theme=dark" alt="HTML, CSS, Sass, JavaScript, React, Vite" />
+
+**BACKEND &amp; DATABASES**
+
+<img src="https://skillicons.dev/icons?i=python,django,postgres,sqlite&amp;theme=dark" alt="Python, Django, PostgreSQL, SQLite" />
+
+**WORKFLOW &amp; DESIGN**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&amp;theme=dark" alt="Git, GitHub, VS Code, Figma" />
+
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-OpenAI-101218?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/)
+
+</div>
+
+## 03 / Selected work
+
+| Project | Overview |
+| :--- | :--- |
+| **[Easy Learn](https://github.com/artushbagratunyan/easy-learn)** | A team-built interactive coding education project. React, Vite, Django REST Framework and SQLite. |
+| **[geko](https://github.com/artushbagratunyan/geko)** | A public development repository — explore the source code. |
+| **[Profile experience](https://github.com/artushbagratunyan/artushbagratunyan)** | Custom SVG visuals, GitHub profile design and contribution animations. |
+
+[Explore all public repositories →](https://github.com/artushbagratunyan?tab=repositories)
+
+## 04 / GitHub telemetry
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=artushbagratunyan&amp;theme=radical" width="100%" alt="GitHub contribution overview" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=artushbagratunyan&amp;theme=radical" width="48%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=artushbagratunyan&amp;theme=radical" width="48%" alt="Most used languages by commits" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=artushbagratunyan&amp;bg_color=0D1117&amp;color=FF778B&amp;line=FF405A&amp;point=F5DCE2&amp;area=true&amp;area_color=9E253B&amp;hide_border=true&amp;custom_title=CONTRIBUTION%20TIMELINE" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+[View native GitHub contributions →](https://github.com/artushbagratunyan#year-list)
+
+<sub>Live cards reflect public activity and may occasionally be unavailable.</sub>
+
+## 05 / Contribution sequence
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/artushbagratunyan/artushbagratunyan/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>ARTUSH BAGRATUNYAN &nbsp; / &nbsp; DESIGN · DEVELOPMENT · PROGRESS</sub>
+
+**Good code is built one improvement at a time.**
+
+[![Profile views](https://komarev.com/ghpvc/?username=artushbagratunyan&amp;label=PROFILE+VIEWS&amp;color=b52c46&amp;style=flat-square)](https://github.com/artushbagratunyan)
+
+</div>

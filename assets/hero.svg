@@ -1,59 +1,27 @@
-<svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="260" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#090A0D"/>
-      <stop offset="0.55" stop-color="#151015"/>
-      <stop offset="1" stop-color="#090A0D"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FF4058" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FF4058"/>
-      <stop offset="1" stop-color="#FF4058" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" stroke="#FF4058" stroke-opacity=".10" stroke-width="1"/>
-    </pattern>
-  </defs>
-
-  <rect width="1000" height="260" rx="18" fill="url(#bg)"/>
-  <rect width="1000" height="260" rx="18" fill="url(#grid)"/>
-  <rect x="1" y="1" width="998" height="258" rx="17" stroke="#FF4058" stroke-opacity=".42" stroke-width="2"/>
-
-  <g opacity=".75" font-family="monospace" font-size="12" letter-spacing="3" fill="#FF8A99">
-    <text x="42" y="42">ARTUSHBAGRATUNYAN/DEVELOPERPROFILE</text>
-    <text x="820" y="42">[ BUILD MODE: ON ]</text>
-  </g>
-
-  <g font-family="monospace">
-    <text x="48" y="132" font-size="62" font-weight="700" letter-spacing="2" fill="#F5F5F5">CODE.</text>
-    <text x="255" y="132" font-size="62" font-weight="700" letter-spacing="2" fill="#FF4058" filter="url(#glow)">LEARN.</text>
-    <text x="515" y="132" font-size="62" font-weight="700" letter-spacing="2" fill="#F5F5F5">BUILD.</text>
-    <text x="52" y="174" font-size="16" letter-spacing="2" fill="#C3B8BC">REACT  /  PYTHON  /  DJANGO  /  JAVASCRIPT</text>
-  </g>
-
-  <path d="M48 205H952" stroke="#6E2633" stroke-width="2"/>
-  <path d="M48 205H952" stroke="url(#line)" stroke-width="3" filter="url(#glow)">
-    <animate attributeName="stroke-dasharray" values="0 904;220 684;0 904" dur="4.5s" repeatCount="indefinite"/>
-    <animate attributeName="stroke-dashoffset" values="0;-904" dur="4.5s" repeatCount="indefinite"/>
-  </path>
-
-  <g transform="translate(52 226)" font-family="monospace" font-size="11" fill="#FF7B8D">
-    <circle cx="4" cy="-3" r="4" fill="#FF4058">
-      <animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="18" y="1" letter-spacing="2">STATUS: BUILDING / SHIPPING / IMPROVING</text>
-  </g>
-
-  <g transform="translate(900 92)" stroke="#FF4058" stroke-width="2" opacity=".9">
-    <circle r="26" stroke-opacity=".28"/>
-    <circle r="16" stroke-opacity=".55">
-      <animate attributeName="r" values="16;23;16" dur="3s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".8;.25;.8" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="5" fill="#FF4058" filter="url(#glow)"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="360" viewBox="0 0 1080 360" role="img" aria-labelledby="title desc">
+<title id="title">Artush Bagratunyan — Crimson Cyber</title><desc id="desc">Dark red futuristic skyline with animated radar and developer name.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07090d"/><stop offset=".68" stop-color="#120b12"/><stop offset="1" stop-color="#290c18"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#f33c50" stop-opacity=".26"/><stop offset="1" stop-color="#f33c50" stop-opacity="0"/></radialGradient>
+<linearGradient id="ground" x2="0" y2="1"><stop stop-color="#ff405a" stop-opacity=".3"/><stop offset="1" stop-color="#ff405a" stop-opacity="0"/></linearGradient>
+<linearGradient id="beam"><stop stop-color="#ff405a" stop-opacity="0"/><stop offset=".5" stop-color="#ff6576" stop-opacity=".75"/><stop offset="1" stop-color="#ff405a" stop-opacity="0"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#090b10"/><stop offset=".5" stop-color="#090b10" stop-opacity=".9"/><stop offset="1" stop-color="#090b10" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#f17c8d" stroke-opacity=".065"/></pattern>
+<pattern id="windows" width="17" height="19" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="3" height="6" rx=".6" fill="#fc5b70" opacity=".38"/></pattern>
+<clipPath id="clip"><rect width="1080" height="360" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1080" height="360" fill="url(#bg)"/><rect width="1080" height="360" fill="url(#grid)"/>
+<ellipse cx="860" cy="168" rx="330" ry="240" fill="url(#halo)"/>
+<g fill="none" stroke="#ef4056" opacity=".55"><circle cx="850" cy="145" r="102" stroke-opacity=".3"/><circle cx="850" cy="145" r="86" stroke-dasharray="3 9"/><circle cx="850" cy="145" r="69" stroke-opacity=".3"/><path d="M850 33v13m0 198v13M738 145h13m198 0h13" stroke-width="2"/><g><path d="M850 43a102 102 0 0 1 98 76" stroke="#ff6d80" stroke-width="2.5" stroke-linecap="round"/><animateTransform attributeName="transform" type="rotate" from="0 850 145" to="360 850 145" dur="18s" repeatCount="indefinite"/></g></g>
+<g fill="#13121d" stroke="#783043"><path d="M600 252V192h37v60M650 252V164h50v88M712 252V115h43v137M767 252V183h35v69M816 252V96h64v156M891 252V151h34v101M937 252V120h53v132M1000 252V188h33v64M1044 252V154h36v98"/><path d="M835 96V74h27v22M848 74V51M732 115V88M961 120V97" fill="none" stroke="#f64b63"/></g>
+<g fill="url(#windows)"><path d="M654 168h42v84h-42zM716 119h35v133h-35zM820 100h56v152h-56zM895 155h26v97h-26zM941 124h45v128h-45zM1048 158h32v94h-32z"/></g>
+<path d="M590 252H1080" stroke="#ff405a" stroke-opacity=".65"/><g fill="none" stroke="url(#ground)"><path d="M680 252 470 360M740 252 630 360M800 252 790 360M860 252 950 360M920 252 1110 360M600 267H1080M560 288H1080M510 320H1080M470 350H1080"/></g>
+<rect x="450" width="300" height="360" fill="url(#fade)"/><rect y="249" width="1080" height="2" fill="url(#beam)"><animate attributeName="opacity" values=".15;.9;.15" dur="4s" repeatCount="indefinite"/></rect>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<g font-size="11" letter-spacing="2.6" fill="#ff788b"><text x="49" y="44">AB / DEVELOPER PORTFOLIO</text><text x="1031" y="44" text-anchor="end">SYSTEM / 01</text></g><path d="M49 64H1031" stroke="#ff405a" stroke-opacity=".23" stroke-dasharray="2 5"/>
+<rect x="49" y="87" width="4" height="94" rx="2" fill="#ff4159"/><text x="68" y="130" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="3" fill="#f6f4f7">ARTUSH</text><text x="68" y="181" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" letter-spacing="2.2" fill="#ff556d">BAGRATUNYAN</text>
+<text x="50" y="221" font-size="16" letter-spacing="3" fill="#d7c5d0">FULL-STACK DEVELOPER<tspan fill="#ff5b73">_</tspan></text><text x="50" y="286" font-size="14" fill="#b9b4c1">Build with purpose. Learn by doing.</text>
+<circle cx="55" cy="322" r="4" fill="#ff4d66"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle><text x="68" y="326" font-size="11" letter-spacing="1.7" fill="#ff8a9a">ARMENIA / CONTINUOUS LEARNING</text><text x="1030" y="326" text-anchor="end" font-size="11" letter-spacing="2" fill="#e5a0ac">DESIGN · CODE · ITERATE</text></g>
+<rect x="1" y="1" width="1078" height="358" rx="17" fill="none" stroke="#ff5169" stroke-opacity=".48"/><path d="M17 60V17h43M1020 17h43v43M17 300v43h43M1020 343h43v-43" fill="none" stroke="#ff6277" stroke-width="2"/>
+</g></svg>
