@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img"><title>Artush Bagratunyan • Full-Stack Developer</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101b29"/><stop offset="1" stop-color="#10131d"/></linearGradient>
+  <linearGradient id="trace"><stop stop-color="#ff576b"/><stop offset="1" stop-color="#76e5d5"/></linearGradient>
+  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M0 23V0H23" fill="none" stroke="#4f7185" stroke-opacity=".24"/></pattern>
+</defs>
+<rect x="1" y="1" width="958" height="282" rx="18" fill="url(#bg)" stroke="#334655" stroke-width="2"/>
+<rect x="1" y="1" width="958" height="282" rx="18" fill="url(#grid)"/>
+<path d="M30 51H930M30 237H930" stroke="#324451"/>
+<circle cx="46" cy="26" r="4" fill="#76e5d5"/>
+<text x="60" y="32" fill="#9ab1c3" font-size="15" letter-spacing="2" font-family="monospace">DEVELOPER PROFILE</text>
+<text x="42" y="111" fill="#f2f7fb" font-size="59" font-weight="700" font-family="sans-serif">Artush</text>
+<text x="42" y="172" fill="#f2f7fb" font-size="59" font-weight="700" font-family="sans-serif">Bagratunyan</text>
+<text x="45" y="212" fill="#76e5d5" font-size="22" letter-spacing="3" font-family="monospace">FULL-STACK DEVELOPER</text>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M640 198V111L705 69 770 110 836 72 905 111V198L838 220 771 193 706 221Z M640 111L706 149 770 110 837 150 905 111 M706 149V221 M837 150V220 M771 110V193" stroke="#376476" stroke-width="2"/>
+  <path d="M640 198 706 149 770 110 837 150 905 111" stroke="url(#trace)" stroke-width="3"/>
+  <path d="M640 198 706 149 770 110 837 150 905 111" stroke="#f0fffd" stroke-width="2" stroke-dasharray="21 330" opacity=".85"><animate attributeName="stroke-dashoffset" from="0" to="-351" dur="5s" repeatCount="indefinite"/></path>
+</g>
+<g fill="#76e5d5"><circle cx="640" cy="198" r="4"/><circle cx="706" cy="149" r="4"/><circle cx="770" cy="110" r="4"/><circle cx="837" cy="150" r="4"/><circle cx="905" cy="111" r="4"/></g>
+<text x="45" y="262" fill="#a7bdcb" font-size="15" letter-spacing="1.5" font-family="monospace">WEB INTERFACES  /  APIS  /  3D EXPERIENCES</text>
+<path d="M878 259h35m-18-8v16" stroke="#ff576b" opacity=".8"/></svg>
