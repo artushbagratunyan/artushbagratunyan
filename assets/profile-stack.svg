@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="68" viewBox="0 0 960 68" role="img"><title>01 / TECH STACK</title>
+<rect x="1" y="1" width="958" height="66" rx="12" fill="#121d2a" stroke="#344654" stroke-width="2"/>
+<path d="M17 20v28" stroke="#76e5d5" stroke-width="4" stroke-linecap="round"/>
+<text x="35" y="42" fill="#76e5d5" font-family="monospace" font-size="24" font-weight="700">01</text>
+<path d="M82 18v32" stroke="#435969" stroke-width="2"/>
+<text x="101" y="42" fill="#f0f5f9" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="2">TECH STACK</text>
+<path d="M786 33h39l12-9h29l12 9h49" fill="none" stroke="#76e5d5" opacity=".65" stroke-width="2"/>
+<circle cx="927" cy="33" r="4" fill="#76e5d5"/></svg>
