@@ -18,11 +18,15 @@
 ### Frontend
 
 <p align="left">
-  <img src="./assets/badges/logo-typescript.svg" height="38" alt="TypeScript" title="TypeScript" />
+  <img src="./assets/badges/logo-html5.svg" height="38" alt="HTML5" title="HTML5" />
+  <img src="./assets/badges/logo-css3.svg" height="38" alt="CSS3" title="CSS3" />
   <img src="./assets/badges/logo-javascript.svg" height="38" alt="JavaScript" title="JavaScript" />
+  <img src="./assets/badges/logo-typescript.svg" height="38" alt="TypeScript" title="TypeScript" />
   <img src="./assets/badges/logo-react.svg" height="38" alt="React" title="React" />
   <img src="./assets/badges/logo-next-js.svg" height="38" alt="Next.js" title="Next.js" />
+  <img src="./assets/badges/logo-vite.svg" height="38" alt="Vite" title="Vite" />
   <img src="./assets/badges/logo-tailwind-css.svg" height="38" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="./assets/badges/logo-i18next.svg" height="38" alt="i18next" title="i18next" />
 </p>
 
 ### Backend & Data
@@ -32,6 +36,7 @@
   <img src="./assets/badges/logo-django.svg" height="38" alt="Django" title="Django" />
   <img src="./assets/badges/logo-django-rest-framework.svg" height="38" alt="Django REST Framework" title="Django REST Framework" />
   <img src="./assets/badges/logo-postgresql.svg" height="38" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="./assets/badges/logo-sqlite.svg" height="38" alt="SQLite" title="SQLite" />
 </p>
 
 ### 3D & Testing
@@ -39,15 +44,17 @@
 <p align="left">
   <img src="./assets/badges/logo-three-js.svg" height="38" alt="Three.js" title="Three.js" />
   <img src="./assets/badges/logo-playwright.svg" height="38" alt="Playwright" title="Playwright" />
-  <img src="./assets/badges/logo-django-tests.svg" height="38" alt="Django tests" title="Django tests" />
 </p>
 
-### Workflow
+Three.js and React Three Fiber for the GarageX studio; Playwright for browser tests.
+
+### Tooling & CI
 
 <p align="left">
   <img src="./assets/badges/logo-git.svg" height="38" alt="Git" title="Git" />
   <img src="./assets/badges/logo-github.svg" height="38" alt="GitHub" title="GitHub" />
-  <img src="./assets/badges/logo-vs-code.svg" height="38" alt="VS Code" title="VS Code" />
+  <img src="./assets/badges/logo-docker.svg" height="38" alt="Docker" title="Docker" />
+  <img src="./assets/badges/logo-github-actions.svg" height="38" alt="GitHub Actions" title="GitHub Actions" />
 </p>
 
 <h2><img src="./assets/profile-projects.svg" width="100%" alt="02 / Projects in practice" /></h2>
