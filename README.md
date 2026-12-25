@@ -15,12 +15,40 @@
 
 <h2><img src="./assets/profile-stack.svg" width="100%" alt="01 / Tech stack" /></h2>
 
-| Layer | What I use |
-| :--- | :--- |
-| **Frontend** | TypeScript · JavaScript · React · Next.js · Tailwind CSS |
-| **Backend &amp; data** | Python · Django · Django REST Framework · PostgreSQL |
-| **3D &amp; testing** | Three.js · Playwright · Django tests |
-| **Workflow** | Git · GitHub · VS Code |
+### Frontend
+
+<p align="left">
+  <img src="./assets/badges/typescript.svg" height="38" alt="TypeScript" title="TypeScript" />
+  <img src="./assets/badges/javascript.svg" height="38" alt="JavaScript" title="JavaScript" />
+  <img src="./assets/badges/react.svg" height="38" alt="React" title="React" />
+  <img src="./assets/badges/next-js.svg" height="38" alt="Next.js" title="Next.js" />
+  <img src="./assets/badges/tailwind-css.svg" height="38" alt="Tailwind CSS" title="Tailwind CSS" />
+</p>
+
+### Backend & Data
+
+<p align="left">
+  <img src="./assets/badges/python.svg" height="38" alt="Python" title="Python" />
+  <img src="./assets/badges/django.svg" height="38" alt="Django" title="Django" />
+  <img src="./assets/badges/django-rest-framework.svg" height="38" alt="Django REST Framework" title="Django REST Framework" />
+  <img src="./assets/badges/postgresql.svg" height="38" alt="PostgreSQL" title="PostgreSQL" />
+</p>
+
+### 3D & Testing
+
+<p align="left">
+  <img src="./assets/badges/three-js.svg" height="38" alt="Three.js" title="Three.js" />
+  <img src="./assets/badges/playwright.svg" height="38" alt="Playwright" title="Playwright" />
+  <img src="./assets/badges/django-tests.svg" height="38" alt="Django tests" title="Django tests" />
+</p>
+
+### Workflow
+
+<p align="left">
+  <img src="./assets/badges/git.svg" height="38" alt="Git" title="Git" />
+  <img src="./assets/badges/github.svg" height="38" alt="GitHub" title="GitHub" />
+  <img src="./assets/badges/vs-code.svg" height="38" alt="VS Code" title="VS Code" />
+</p>
 
 <h2><img src="./assets/profile-projects.svg" width="100%" alt="02 / Projects in practice" /></h2>
 
