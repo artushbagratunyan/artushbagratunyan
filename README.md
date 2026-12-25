@@ -1,20 +1,45 @@
+<!-- Profile artwork is stored locally in assets/. -->
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Artush Bagratunyan: Code. Learn. Build.">
+  <img src="./assets/profile-signal.svg" width="100%" alt="Artush Bagratunyan, Full-Stack Developer" />
 </p>
 
-# Artush Bagratunyan
+<p align="center">
+  I build web interfaces and the APIs behind them. My current project is <strong>GarageX</strong>, a digital garage with an interactive 3D customization studio.
+</p>
 
-**Full-Stack Developer** · React, Next.js, Python & Django
+<p align="center">
+  <a href="https://github.com/artushbagratunyan/GarageX/tree/dev"><strong>Explore GarageX ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/artushbagratunyan?tab=repositories">Browse my repositories ↗</a>
+</p>
 
-I build web apps from the UI to the API. I’m currently building GarageX, a digital garage where drivers can save their cars and preview customizations.
+<h2><img src="./assets/profile-stack.svg" width="100%" alt="01 / Tech stack" /></h2>
 
-## Selected projects
+| Layer | What I use |
+| :--- | :--- |
+| **Frontend** | TypeScript · JavaScript · React · Next.js · Tailwind CSS |
+| **Backend &amp; data** | Python · Django · Django REST Framework · PostgreSQL |
+| **3D &amp; testing** | Three.js · Playwright · Django tests |
+| **Workflow** | Git · GitHub · VS Code |
 
-- **[GarageX](https://github.com/artushbagratunyan/GarageX/tree/dev)** · My full-stack project, in development. It combines a private garage with an interactive 3D studio for previewing paint colors and adding Armenian license plates. Built with Next.js, Django REST Framework, and PostgreSQL.
-- **[ATLAS](https://github.com/Aramo03/Atlas-Project)** · A team-built interactive world atlas. I contributed data loading and validation on the backend and map coordinate helpers on the frontend. [See my frontend PR](https://github.com/Aramo03/Atlas-Project/pull/16).
-- **GEKO** · A collaborative education app. I worked on the React/Vite frontend, API integration, and localization in Armenian, English, and Russian.
+<h2><img src="./assets/profile-projects.svg" width="100%" alt="02 / Projects in practice" /></h2>
 
-## Toolbox
+### [GarageX](https://github.com/artushbagratunyan/GarageX/tree/dev) · In development
 
-**Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS  
-**Backend:** Python, Django, Django REST Framework, PostgreSQL
+A private garage and vehicle customization studio. I’m building the flow from selecting a car to saving it and trying out paint colors, finishes, and Armenian license plates in 2D or 3D.
+
+**Stack:** Next.js · TypeScript · Django REST Framework · PostgreSQL
+
+### [ATLAS](https://github.com/Aramo03/Atlas-Project) · Team project
+
+An interactive 2D world atlas. I contributed [data loading and validation](https://github.com/Aramo03/Atlas-Project/pull/4) on the backend and [map colors and coordinate helpers](https://github.com/Aramo03/Atlas-Project/pull/16) on the frontend.
+
+### GEKO · Team project
+
+An educational web app. My work focused on the React/Vite frontend, API integration, and localization in Armenian, English, and Russian.
+
+<h2><img src="./assets/profile-activity.svg" width="100%" alt="03 / GitHub activity" /></h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/artushbagratunyan/artushbagratunyan/output/github-contribution-grid-snake.svg" width="100%" alt="Animated visualization of my GitHub contributions" />
+</p>
